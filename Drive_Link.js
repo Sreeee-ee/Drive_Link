@@ -15,7 +15,7 @@ function generatePDFLinksSheet() {
   ]);
 
   // Get parent folder
-  const parentFolder = DriveApp.getFolderById("1MgvaajRgrrv909T1zlE2dgV3hwXRUd2O");
+  const parentFolder = DriveApp.getFolderById("1Ya_4L98SXBDc1VFQ5R8ftgGWeomXRYhD");
 
   // Start scanning
   scanFolders(parentFolder, sheet, parentFolder.getName());
